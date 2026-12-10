@@ -1,43 +1,43 @@
 {
   "version": 1,
   "baseDir": "indeedmarketreports/",
-  "generatedAt": "2026-11-12T14:21:10Z",
+  "generatedAt": "2026-12-10T14:12:13Z",
   "width": 800,
   "quality": 50,
   "format": "webp",
   "files": [
     {
+      "file": "Indeed PLUS 職種カテゴリー別 トレンド考察・需給変化.pdf",
+      "sha256": "bdc636a7ac0667fba018146b8a92105a735356f62091c1b57b6ba5e1961c5732",
+      "pages": 291,
+      "previewBase": "page-previews/files/bdc636a7ac0667fba018146b8a92105a735356f62091c1b57b6ba5e1961c5732",
+      "width": 800,
+      "quality": 50,
+      "format": "webp"
+    },
+    {
       "file": "Indeed PLUS 職種カテゴリー別トレンド.PDF",
-      "sha256": "65aa7ee97222f158638f3d3af9ab2923b85c9775ccc12fa68a118b9b37149aef",
+      "sha256": "f46c7cd4c9c5cd087348d295ebae819376f2384add3f20b60dec8a47afcc51aa",
       "pages": 578,
-      "previewBase": "page-previews/files/65aa7ee97222f158638f3d3af9ab2923b85c9775ccc12fa68a118b9b37149aef",
+      "previewBase": "page-previews/files/f46c7cd4c9c5cd087348d295ebae819376f2384add3f20b60dec8a47afcc51aa",
       "width": 800,
       "quality": 50,
       "format": "webp"
     },
     {
       "file": "Indeed PLUS 職種別トレンド.PDF",
-      "sha256": "f6221b3fc831b1b96148f2440b58b297d414a0e05ce953fc746972543c9dbbda",
+      "sha256": "db28dfe4be5ef07039e1853672c9c37a0717cf8abef7801dd1f489e4d6bd2f18",
       "pages": 378,
-      "previewBase": "page-previews/files/f6221b3fc831b1b96148f2440b58b297d414a0e05ce953fc746972543c9dbbda",
-      "width": 800,
-      "quality": 50,
-      "format": "webp"
-    },
-    {
-      "file": "Indeed PLUS職種カテゴリー別 トレンド考察・需給変化.PDF",
-      "sha256": "930f12e8389a299bcfc075d1f031b32fd9d3980f754db0df8868d077111a3d48",
-      "pages": 291,
-      "previewBase": "page-previews/files/930f12e8389a299bcfc075d1f031b32fd9d3980f754db0df8868d077111a3d48",
+      "previewBase": "page-previews/files/db28dfe4be5ef07039e1853672c9c37a0717cf8abef7801dd1f489e4d6bd2f18",
       "width": 800,
       "quality": 50,
       "format": "webp"
     },
     {
       "file": "Indeed 職種別キーワードレポート.PDF",
-      "sha256": "fb3e1d7a4974aba35538e4276a8f20fb6903e70b94c5211c3ade8380bfe63838",
+      "sha256": "5ab47fee3641cf80dd63a78b5b0675806414153d0e9838d738e4fd44c148b1d9",
       "pages": 365,
-      "previewBase": "page-previews/files/fb3e1d7a4974aba35538e4276a8f20fb6903e70b94c5211c3ade8380bfe63838",
+      "previewBase": "page-previews/files/5ab47fee3641cf80dd63a78b5b0675806414153d0e9838d738e4fd44c148b1d9",
       "width": 800,
       "quality": 50,
       "format": "webp"
@@ -62,18 +62,18 @@
     },
     {
       "file": "求職者検索トレンド.PDF",
-      "sha256": "74f06e3079adfa1400737c0cdd7bf1577a096e24dd9c52f904dd2f08f9f6c1b2",
+      "sha256": "b002e142134cec12e0e62391f053719d9a1333f55422753631b5d5d983cd6c39",
       "pages": 205,
-      "previewBase": "page-previews/files/74f06e3079adfa1400737c0cdd7bf1577a096e24dd9c52f904dd2f08f9f6c1b2",
+      "previewBase": "page-previews/files/b002e142134cec12e0e62391f053719d9a1333f55422753631b5d5d983cd6c39",
       "width": 800,
       "quality": 50,
       "format": "webp"
     },
     {
       "file": "求職者検索ワードランキング.PDF",
-      "sha256": "75ea7c7d8d4d6353e6593fc229c16d3d6c27966e296f315408ec3e3ca57c28ac",
+      "sha256": "8ca61bb6f3af9fba4e815146ea7176d988c5c0cc36ab7544f9dd943ae8052c1b",
       "pages": 50,
-      "previewBase": "page-previews/files/75ea7c7d8d4d6353e6593fc229c16d3d6c27966e296f315408ec3e3ca57c28ac",
+      "previewBase": "page-previews/files/8ca61bb6f3af9fba4e815146ea7176d988c5c0cc36ab7544f9dd943ae8052c1b",
       "width": 800,
       "quality": 50,
       "format": "webp"
