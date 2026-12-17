@@ -2,7 +2,7 @@
   "version": 1,
   "extractorVersion": 3,
   "baseDir": "indeedmarketreports/",
-  "generatedAt": "2026-12-10T14:13:48Z",
+  "generatedAt": "2026-12-17T04:56:00Z",
   "files": [
     {
       "file": "Indeed PLUS 職種カテゴリー別 トレンド考察・需給変化.pdf",
@@ -69414,8 +69414,8 @@
       ]
     },
     {
-      "file": "Indeed【2026年10月】クライアント様向け情報共有 2.pdf",
-      "sha256": "2fb803e9557757f2d281b746b260899462b892e572ce2ee627ce59e84bcb23ab",
+      "file": "【2026年12月】パートナー様向け情報共有.pdf",
+      "sha256": "bcbd17efd56018176da72dbe8ca573b560c53bb5814abb6a8be7df480f6706e5",
       "pages": []
     },
     {

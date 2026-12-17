@@ -2,8 +2,16 @@
   "version": 1,
   "normalization": "NFKC-remove-whitespace-lower-ja-v1",
   "baseDir": "indeedmarketreports/",
-  "generatedAt": "2026-12-10T14:11:50.466Z",
+  "generatedAt": "2026-12-17T04:55:58.602Z",
   "files": [
+    {
+      "file": "【2026年12月】パートナー様向け情報共有.pdf",
+      "index": "search-index/files/bcbd17efd56018176da72dbe8ca573b560c53bb5814abb6a8be7df480f6706e5.json",
+      "pages": 11,
+      "textChars": 1861,
+      "sizeBytes": 2273092,
+      "sha256": "bcbd17efd56018176da72dbe8ca573b560c53bb5814abb6a8be7df480f6706e5"
+    },
     {
       "file": "Indeed PLUS 職種カテゴリー別 トレンド考察・需給変化.pdf",
       "index": "search-index/files/bdc636a7ac0667fba018146b8a92105a735356f62091c1b57b6ba5e1961c5732.json",
@@ -35,14 +43,6 @@
       "textChars": 276033,
       "sizeBytes": 37749630,
       "sha256": "5ab47fee3641cf80dd63a78b5b0675806414153d0e9838d738e4fd44c148b1d9"
-    },
-    {
-      "file": "Indeed【2026年10月】クライアント様向け情報共有 2.pdf",
-      "index": "search-index/files/2fb803e9557757f2d281b746b260899462b892e572ce2ee627ce59e84bcb23ab.json",
-      "pages": 9,
-      "textChars": 1164,
-      "sizeBytes": 1241747,
-      "sha256": "2fb803e9557757f2d281b746b260899462b892e572ce2ee627ce59e84bcb23ab"
     },
     {
       "file": "求職者検索トレンド.PDF",
